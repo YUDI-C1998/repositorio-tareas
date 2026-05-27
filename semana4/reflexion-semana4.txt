@@ -1,1 +1,9 @@
-Es importante que las comunidades puedan construir sus propias herramientas tecnológicas con tecnologías abiertas como Node.js porque les da independencia y control sobre su tecnología. No tienen que depender de empresas externas ni pagar licencias costosas. Al ser código abierto, cualquier persona puede aprender a usarlo y modificarlo según sus necesidades específicas. Node.js es especialmente útil porque usa JavaScript, un lenguaje muy común y fácil de aprender. Las comunidades pueden crear aplicaciones para resolver problemas locales, como sistemas de denuncias ciudadanas, mapas de recursos comunitarios o alertas de emergencia. Además, el código abierto permite que otros revisen que la herramienta sea segura y transparente. Esto fomenta la colaboración y el aprendizaje colectivo. En conclusión, las tecnologías abiertas empoderan a las comunidades para ser dueñas de sus propias soluciones tecnológicas.
+Es importante que las comunidades puedan construir sus propias herramientas tecnológicas con tecnologías abiertas como Node.js porque les da independencia y control sobre su tecnología.
+
+No tienen que depender de empresas externas ni pagar licencias costosas. Al ser código abierto, cualquier persona puede aprender a usarlo y modificarlo según sus necesidades específicas.
+
+Node.js es especialmente útil porque usa JavaScript, un lenguaje muy común y fácil de aprender. Las comunidades pueden crear aplicaciones para resolver problemas locales, como sistemas de denuncias ciudadanas, mapas de recursos comunitarios o alertas de emergencia.
+
+Además, el código abierto permite que otros revisen que la herramienta sea segura y transparente. Esto fomenta la colaboración y el aprendizaje colectivo.
+
+En conclusión, las tecnologías abiertas empoderan a las comunidades para ser dueñas de sus propias soluciones tecnológicas.
